@@ -1,0 +1,5 @@
+{
+  "name": "AI-Powered Class Roster",
+  "description": "A dynamic and visually appealing class roster application that uses the Gemini API to generate initial student data and provide personalized, positive feedback for each student.",
+  "requestFramePermissions": []
+}
